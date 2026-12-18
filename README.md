@@ -8,6 +8,37 @@ An explainable credit-risk analytics case study for small-business lending. It c
 - What share of the illustrative portfolio is high risk?
 - Which active accounts warrant early review?
 
+## Visual overview
+
+### Explainable scorecard workflow
+```mermaid
+flowchart TD
+ A[Synthetic SME financial and repayment data] --> B[Validate input features]
+ B --> C[Apply transparent points-based heuristic]
+ C --> D[Assign High, Medium or Low band]
+ D --> E[Summarise exposure and observed outcomes]
+ E --> F[Early-warning review queue]
+ F --> G[Human review only]
+```
+
+### Observed loan outcomes in the sample
+```mermaid
+pie showData
+ title Synthetic loan outcome labels
+ "Current" : 13
+ "Delinquent" : 3
+ "Default" : 4
+```
+
+### Portfolio exposure by loan status
+```mermaid
+xychart-beta
+ title "Loan exposure by status"
+ x-axis ["Current","Delinquent","Default"]
+ y-axis "Exposure units" 0 --> 2500000
+ bar [2630000,440000,580000]
+```
+
 ## Project structure
 - `data/sme_loans.csv` — illustrative synthetic applicant and loan data.
 - `src/analyze_credit.py` — scorecard, segment metrics, and monitoring outputs.
