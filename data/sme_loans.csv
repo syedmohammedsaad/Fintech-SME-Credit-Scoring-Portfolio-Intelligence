@@ -1,0 +1,21 @@
+loan_id,industry,annual_revenue,monthly_cashflow_volatility_pct,debt_to_revenue,repayment_misses_12m,months_in_business,loan_amount,loan_status,default_12m
+SME001,Retail,850000,12,0.28,0,48,120000,Current,0
+SME002,Food Services,420000,31,0.62,2,18,90000,Delinquent,1
+SME003,Professional Services,1250000,9,0.19,0,72,180000,Current,0
+SME004,Manufacturing,2100000,18,0.44,1,60,350000,Current,0
+SME005,Transport,680000,36,0.71,3,24,150000,Default,1
+SME006,Retail,560000,22,0.51,1,30,100000,Current,0
+SME007,Healthcare Services,1750000,11,0.25,0,84,240000,Current,0
+SME008,Food Services,390000,42,0.83,4,14,110000,Default,1
+SME009,Construction,980000,27,0.58,2,36,220000,Delinquent,1
+SME010,Professional Services,730000,8,0.21,0,54,95000,Current,0
+SME011,Manufacturing,2600000,15,0.39,0,96,420000,Current,0
+SME012,Transport,510000,33,0.67,2,20,130000,Delinquent,1
+SME013,Retail,1150000,14,0.32,0,66,160000,Current,0
+SME014,Construction,620000,29,0.76,3,16,175000,Default,1
+SME015,Healthcare Services,940000,10,0.24,0,42,125000,Current,0
+SME016,Food Services,790000,25,0.49,1,40,140000,Current,0
+SME017,Professional Services,1850000,13,0.30,0,90,260000,Current,0
+SME018,Transport,880000,21,0.55,1,32,190000,Current,0
+SME019,Manufacturing,1450000,17,0.41,0,58,230000,Current,0
+SME020,Construction,470000,39,0.79,4,12,145000,Default,1
