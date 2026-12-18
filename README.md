@@ -58,11 +58,11 @@ All records are synthetic. The scorecard is a transparent educational heuristic,
 
 ## Interactive Streamlit dashboard
 
-[![Deploy on Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=https%3A%2F%2Fgithub.com%2Fsyedmohammedsaad%2FFintech-SME-Credit-Scoring-Portfolio-Intelligence&branch=main&mainModule=app.py)
+[![Open live dashboard](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://syedmohammedsaad-fintech-sme-credit-scoring-portfoli-app-kcdidy.streamlit.app/)
 
-The interactive dashboard is defined in `app.py`. To publish it, open the **Deploy on Streamlit** link, sign in to Streamlit Community Cloud with GitHub, select this repository, keep branch `main` and app file `app.py`, then deploy. Streamlit will provide the permanent public app URL after the deployment completes.
+The interactive dashboard is defined in `app.py` and is deployed on Streamlit Community Cloud.
 
-**Live demo:** Pending first-time Streamlit Community Cloud deployment. The repository and app are ready; the live URL will be added here after Streamlit completes deployment.
+**Live demo:** [Open Fintech SME Credit Scoring & Portfolio Intelligence](https://syedmohammedsaad-fintech-sme-credit-scoring-portfoli-app-kcdidy.streamlit.app/)
 
 **Run locally**
 ```bash
